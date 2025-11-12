@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Imágenes</title>
+  <link rel="stylesheet" href="static/estilos.css">
+  <script defer src="static/script.js"></script>
+</head>
+<body onload="bienvenidaEdad()">
+
+  <header>
+    <h1 class="titulo-animado">Galería Animada</h1>
+  </header>
+
+  <main>
+    <div class="contenedor-mensaje">
+      <p id="mensajeEdad" class="mensaje-edad"></p>
+    </div>
+
+    <h2 class="seccion-titulo">Nuestras Imagenes</h2>
+
+    <div class="galeria">
+      <img src="imagenes/akihabara.jpg" class="anim1" onmouseover="cambiarImg(this)" onmouseout="restaurarImg(this)">
+      <img src="imagenes/asakusa.jpg" class="anim2" onmouseover="cambiarImg(this)" onmouseout="restaurarImg(this)">
+      <img src="imagenes/itsukushima.jpg" class="anim3" onmouseover="cambiarImg(this)" onmouseout="restaurarImg(this)">
+      <img src="imagenes/kioto.jpg" class="anim4" onmouseover="cambiarImg(this)" onmouseout="restaurarImg(this)">
+      <img src="imagenes/montekii.jpg" class="anim5" onmouseover="cambiarImg(this)" onmouseout="restaurarImg(this)">
+    </div>
+
+    <div class="botonera">
+      <a href="index.html" class="boton-tarjeta">Inicio</a>
+      <a href="pagina3.html" class="boton-tarjeta">Tabla de Operaciones</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Desarrollado por Axel Vera y Aragón</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,408 @@
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(to right, #fff8e1, #e0f7fa);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #0288d1;
+  color: white;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.titulo-animado {
+  animation: moverTitulo 2s infinite alternate;
+}
+
+@keyframes moverTitulo {
+  0% { transform: scale(1); color: white; }
+  100% { transform: scale(1.1); color: #ffeb3b; }
+}
+
+.subtitulo {
+  font-size: 1.1em;
+  font-weight: 300;
+  color: #e0f7fa;
+  margin: 10px 0 0 0;
+  animation: fadeInSubtitle 1.5s ease-in;
+}
+
+@keyframes fadeInSubtitle {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.descripcion {
+  margin: 20px;
+  font-size: 1.1em;
+}
+
+/* ==== Sección de Bienvenida ==== */
+.seccion-bienvenida {
+  background: linear-gradient(135deg, rgba(2, 136, 209, 0.1), rgba(38, 198, 218, 0.1));
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 15px rgba(2, 136, 209, 0.1);
+}
+
+.saludo-principal {
+  color: #0288d1;
+  font-size: 2em;
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+.texto-bienvenida {
+  color: #555;
+  font-size: 1.05em;
+  line-height: 1.8;
+  margin: 0;
+  font-weight: 300;
+}
+
+/* ==== Tarjetas Modernas ==== */
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px 20px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.tarjeta:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  border-color: #0288d1;
+}
+
+.tarjeta-icono {
+  font-size: 3em;
+  margin-bottom: 15px;
+  animation: flotarIcono 2s ease-in-out infinite;
+}
+
+@keyframes flotarIcono {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.tarjeta h3 {
+  color: #0288d1;
+  font-size: 1.5em;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+.tarjeta p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95em;
+  margin-bottom: 20px;
+}
+
+.boton-tarjeta {
+  background: linear-gradient(135deg, #0288d1, #26c6da);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(2, 136, 209, 0.3);
+}
+
+.boton-tarjeta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(2, 136, 209, 0.5);
+}
+
+.boton-tarjeta:active {
+  transform: scale(0.95);
+}
+
+.botonera {
+  margin: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.boton {
+  background-color: #0288d1;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.boton:hover {
+  background-color: #26c6da;
+  transform: scale(1.1);
+}
+
+.boton:active {
+  background-color: #01579b;
+  transform: scale(1.2);
+}
+
+/* ==== Estilos adicionales para las páginas ==== */
+.seccion-titulo {
+  color: #0288d1;
+  font-size: 2em;
+  margin: 30px 0;
+  font-weight: 600;
+}
+
+.mensaje-edad {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #ff9800;
+  font-size: 1.1em;
+  color: #333;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(255, 152, 0, 0.2);
+}
+
+.contenedor-mensaje {
+  margin: 20px 0;
+}
+
+.operacion-icono {
+  margin-right: 8px;
+  font-size: 1.3em;
+}
+
+.boton-tabla {
+  background: linear-gradient(135deg, #0288d1, #26c6da);
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 10px rgba(2, 136, 209, 0.3);
+}
+
+.boton-tabla:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(2, 136, 209, 0.5);
+}
+
+.boton-tabla:active {
+  transform: scale(0.95);
+}
+
+/* ==== Galería ==== */
+.galeria img {
+  border-radius: 10px;
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Animaciones diferentes */
+.anim1 { animation: flotar 3s infinite ease-in-out; }
+.anim2 { animation: rotar 4s infinite linear; }
+.anim3 { animation: agrandar 2.5s infinite alternate; }
+.anim4 { animation: parpadear 2s infinite; }
+.anim5 { animation: deslizar 3s infinite alternate; }
+
+@keyframes flotar { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+@keyframes rotar { from{transform:rotate(0);} to{transform:rotate(360deg);} }
+@keyframes agrandar { from{transform:scale(1);} to{transform:scale(1.2);} }
+@keyframes parpadear { 0%,100%{opacity:1;} 50%{opacity:0.5;} }
+@keyframes deslizar { from{transform:translateX(0);} to{transform:translateX(20px);} }
+
+/* ==== Tabla ==== */
+.tabla-contenedor {
+  margin: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+th, td {
+  border: none;
+  padding: 20px;
+  text-align: left;
+}
+
+th {
+  background-color: #0288d1;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  animation: colorTh 2s infinite alternate;
+}
+
+td {
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:hover {
+  background-color: #f0f0f0;
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@keyframes colorTh {
+  from { background-color: #0288d1; }
+  to { background-color: #26c6da; }
+}
+
+footer {
+  background-color: #004d40;
+  color: white;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+/* ==== Modal de Bienvenida ==== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-contenido {
+  background-color: white;
+  margin: 10% auto;
+  padding: 40px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: slideDown 0.4s ease;
+  text-align: center;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.cerrar {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.cerrar:hover,
+.cerrar:focus {
+  color: #000;
+}
+
+.modal-icono {
+  font-size: 4em;
+  margin-bottom: 20px;
+  animation: bounceIcon 1s ease infinite;
+}
+
+@keyframes bounceIcon {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.modal-contenido h2 {
+  color: #0288d1;
+  font-size: 1.8em;
+  margin: 15px 0;
+}
+
+.modal-contenido p {
+  color: #666;
+  font-size: 1em;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.boton-modal {
+  background: linear-gradient(135deg, #0288d1, #26c6da);
+  color: white;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 10px rgba(2, 136, 209, 0.3);
+}
+
+.boton-modal:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(2, 136, 209, 0.5);
+}
+
+.boton-modal:active {
+  transform: scale(0.95);
+}

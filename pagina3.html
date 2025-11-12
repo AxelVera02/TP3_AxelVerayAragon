@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operaciones Matemáticas</title>
+  <link rel="stylesheet" href="static/estilos.css">
+  <script defer src="static/script.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1 class="titulo-animado">Operaciones Matemáticas</h1>
+  </header>
+
+  <main>
+    <h2 class="seccion-titulo">Realiza Operaciones Matematicas</h2>
+
+    <div class="tabla-contenedor">
+      <table class="tabla-operaciones">
+        <thead>
+          <tr>
+            <th>OPERACIÓN</th>
+            <th>DESCRIPCIÓN</th>
+            <th>ACCIÓN</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <span class="operacion-icono">➕</span>
+              SUMA
+            </td>
+            <td>Suma dos números que ingreses</td>
+            <td><button onclick="sumar()" class="boton-tabla">CALCULAR</button></td>
+          </tr>
+          <tr>
+            <td>
+              <span class="operacion-icono">➗</span>
+              DIVISIÓN
+            </td>
+            <td>Divide el primer número entre el segundo</td>
+            <td><button onclick="dividir()" class="boton-tabla">CALCULAR</button></td>
+          </tr>
+          <tr>
+            <td>
+              <span class="operacion-icono">📊</span>
+              PROMEDIO
+            </td>
+            <td>Calcula el promedio de dos números</td>
+            <td><button onclick="promedio()" class="boton-tabla">CALCULAR</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="botonera">
+      <a href="index.html" class="boton-tarjeta">Inicio</a>
+      <a href="pagina2.html" class="boton-tarjeta">Galería</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Desarrollado por Axel Vera y Aragón</p>
+  </footer>
+</body>
+</html>

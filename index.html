@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina Principal - TP Axel Vera y Aragón</title>
+  <link rel="stylesheet" href="static/estilos.css">
+  <script defer src="static/script.js"></script>
+</head>
+<body onload="mostrarModalBienvenida()">
+
+  <!-- Modal de Bienvenida -->
+  <div id="modalBienvenida" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <div class="modal-icono">👋</div>
+      <h2>¡Bienvenido!</h2>
+      <p id="mensajeModalBienvenida"></p>
+      <button onclick="cerrarModal()" class="boton-modal">Continuar</button>
+    </div>
+  </div>
+
+  <header>
+    <h1 class="titulo-animado">✨ Explora el Mundo Digital ✨</h1>
+    <p class="subtitulo">Bienvenido a una experiencia interactiva</p>
+  </header>
+
+  <main>
+    <div class="seccion-bienvenida">
+      <h2 id="saludoUsuario" class="saludo-principal"></h2>
+      <p class="texto-bienvenida">Descubre una colección de experiencias interactivas diseñadas para inspirar y entretener. Desde una galería de imágenes animadas hasta herramientas matemáticas, tenemos algo especial para ti.</p>
+    </div>
+
+    <div class="contenedor-tarjetas">
+      <div class="tarjeta">
+        <div class="tarjeta-icono">🖼️</div>
+        <h3>Galería Animada</h3>
+        <p>Explora una galería de imágenes con efectos animados al pasar el mouse. Cada imagen se transforma de manera aleatoria cuando interactúas con ella.</p>
+        <a href="pagina2.html" class="boton-tarjeta">Ver Galería</a>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono">📊</div>
+        <h3>Tabla de Operaciones</h3>
+        <p>Realiza operaciones matemáticas interactivas. Suma, divide y calcula promedios con una interfaz intuitiva y funcional.</p>
+        <a href="pagina3.html" class="boton-tarjeta">Ir a Operaciones</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Desarrollado por Axel Vera y Aragón</p>
+  </footer>
+
+</body>
+</html>
